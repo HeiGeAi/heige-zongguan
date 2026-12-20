@@ -1,6 +1,6 @@
 # 总管工作法（heige-zongguan）
 
-![License](https://img.shields.io/badge/license-MIT-green.svg)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 ![Agents](https://img.shields.io/badge/agents-universal-orange.svg)
 ![Shell](https://img.shields.io/badge/bash-3.2%2B-0e7490.svg)
 
@@ -133,6 +133,6 @@ The skill and docs are written in Chinese. Tested on macOS: Codex and Antigravit
 
 ## 许可证 | License
 
-MIT。随便用，随便改，随便分享。
+本项目的原创部分采用 [MIT + NO CLAUDE (MITNC-1.0)](LICENSE)。该许可不向 Anthropic 及第 2 条列明的其他主体授权。此前按 MIT 发布的版本仍适用 MIT，第三方内容保留原许可。
 
-MIT License. Use it, fork it, share it.
+Original work is available under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE). Section 2 excludes Anthropic and the other parties defined there. Earlier MIT versions and third-party materials retain their original licenses.
